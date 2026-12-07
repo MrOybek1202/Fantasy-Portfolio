@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A Life in Motion — Oybek Karimjonov</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0c0b;--co:#ff6a55;--ui:#f7ecdc}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000}}
+:root[data-theme="dark"]{--bg:#000}
+html,body{margin:0;background:var(--bg)}
+#track{height:1000vh}
+#stage{position:fixed;inset:0;background:var(--bg);overflow:hidden}
+#S,#gr{position:absolute;inset:0;width:100%;height:100%}
+#gr{pointer-events:none;mix-blend-mode:soft-light}
+.an{font-family:Anton,Impact,'Arial Narrow',sans-serif}
+.sg{font-family:'Space Grotesk',system-ui,sans-serif;font-weight:700}
+.lm{fill:none;stroke:#0b1430;stroke-width:22;stroke-linecap:round;stroke-linejoin:round}
+.bk{stroke:#2a3a80}
+.u{position:fixed;z-index:3;color:var(--ui);font:700 12px/1 'Space Grotesk',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+#tc{left:calc(18px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+#rl{right:calc(16px + env(safe-area-inset-right,0px));top:18%;bottom:18%;width:2px;background:#f7ecdc40}
+#rf{position:absolute;left:0;right:0;top:0;height:0;background:var(--co)}
+#sn{right:calc(34px + env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));background:none;border:1px solid #f7ecdc80;padding:8px 10px;cursor:pointer;border-radius:4px}
+#hn{left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));transition:opacity .4s}
+</style><link rel="stylesheet" href="experience-story.css?v=v14"><script src="./orientation-fx.js?v=v14" defer></script><style>
+#hn{display:flex!important;flex-direction:column;align-items:center;gap:4px;width:max-content;max-width:90vw;padding:0!important;background:none!important;border:0!important;white-space:nowrap;font:300 15px/1 system-ui,sans-serif!important;letter-spacing:.22em!important;text-transform:uppercase;color:#f7ecdc!important;text-shadow:0 1px 8px #0009;animation:none!important}
+#hn .chev{width:34px;height:32px;fill:none;stroke:#f7ecdc;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 6px #0009);animation:pfchev 1.6s ease-in-out infinite}
+#hn .lbl-d{display:none}#hn .chev{transform:none}
+@media(pointer:fine){#hn .lbl-t{display:none}#hn .lbl-d{display:inline}#hn .chev{transform:rotate(180deg);animation-name:pfchevd}}
+@keyframes pfchev{0%{transform:translateY(8px);opacity:.25}50%{opacity:1}100%{transform:translateY(-8px);opacity:.25}}
+@keyframes pfchevd{0%{transform:rotate(180deg) translateY(8px);opacity:.25}50%{opacity:1}100%{transform:rotate(180deg) translateY(-8px);opacity:.25}}
+@media(prefers-reduced-motion:reduce){#hn .chev{animation:none!important}}
+@media(max-width:700px){.mobile-story{top:calc(70px + 48vh + 26px)!important}}
+@media(max-width:760px),(pointer:coarse){.story-nav{display:none!important}}
+</style><script src="./page-audio.js?v=v14"></script></head><body>
+<header class="story-header"><a href="../index.html#hall">OYBEK KARIMJONOV <span> / A LIFE IN MOTION</span></a><a href="../index.html#hall">Back ↗</a></header>
+<nav class="story-nav" aria-label="Story chapters"><button data-time="2.8" aria-label="01 Origin">01 <span>Origin</span></button><button data-time="14.5" aria-label="02 Learning">02 <span>Learning</span></button><button data-time="19.5" aria-label="03 Practice">03 <span>Practice</span></button><button data-time="23.8" aria-label="04 Next chapter">04 <span>What's next</span></button></nav>
+<div class="sr-only"><h1>A Life in Motion</h1><p>Oybek Karimjonov. From Shahrisabz to studying Artificial Intelligence Solutions and Applications at PDP University in Tashkent, 2026–present. AI Grant Examination: 78/100.</p><h2>Slam Dunk Store</h2><p>Interactive 3D basketball shopping, a custom ball configurator and guided scroll storytelling. Frontend and 3D interaction development.</p></div>
+<div id="track"></div>
+<div id="stage">
+<svg role="img" aria-label="A Life in Motion: a paper character climbs from Shahrisabz to study and project work" id="S" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid meet">
+<defs>
+<clipPath id="vb"><rect width="1600" height="900"/></clipPath>
+<clipPath id="cL"><polygon points="0,0 1100,0 500,900 0,900"/></clipPath>
+<clipPath id="cR"><polygon points="1099,0 1600,0 1600,900 499,900"/></clipPath>
+<clipPath id="sl"><rect width="800" height="900"/></clipPath>
+<clipPath id="sr"><rect x="800" width="800" height="900"/></clipPath>
+<clipPath id="cw"><circle id="cwc" cx="1600" cy="0" r="0"/></clipPath>
+
+<radialGradient id="vg"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".85"/></radialGradient>
+<filter id="ps" x="-10%" y="-10%" width="125%" height="125%"><feDropShadow dx="3" dy="6" stdDeviation="4" flood-color="#0a1440" flood-opacity=".4"/></filter>
+
+<filter id="cr" x="-25%" y="-25%" width="150%" height="150%"><feTurbulence baseFrequency=".011" numOctaves="2" seed="4" result="n"/><feDisplacementMap id="crd" in="SourceGraphic" in2="n" scale="0"/></filter>
+
+<image id="txi" href="../assets/experience/claude/asset-0.jpg" width="511" height="371"/><g id="cd">
+<rect width="1600" height="900" fill="#0d0c0b"/>
+<g id="cdj">
+<circle cx="800" cy="450" r="300" fill="none" stroke="#f7ecdc" stroke-opacity=".4" stroke-width="3"/>
+<circle cx="800" cy="450" r="240" fill="none" stroke="#f7ecdc" stroke-opacity=".25" stroke-width="2"/>
+<path id="sec" fill="#f7ecdc" fill-opacity=".16"/>
+<path d="M800 100V800M450 450H1150" stroke="#f7ecdc" stroke-opacity=".3"/>
+<text id="num" class="an" font-size="460" fill="#f7ecdc" text-anchor="middle">3</text>
+<path id="s0" stroke="#f7ecdc" stroke-opacity=".3"/><path id="s1" stroke="#f7ecdc" stroke-opacity=".3"/><path id="s2" stroke="#f7ecdc" stroke-opacity=".3"/>
+</g>
+<g id="spr" fill="#f7ecdc" fill-opacity=".5"></g>
+<rect width="1600" height="900" fill="url(#vg)"/>
+<rect id="cdb" width="1600" height="900" fill="#000"/>
+</g>
+
+<g id="main">
+<rect x="-1600" y="-900" width="4800" height="2700" fill="#f1e7d5"/>
+<circle id="sun" r="335" fill="#ea594e"/>
+<g id="cam"><g id="terrain"><g id="stairs"></g><g id="road"></g></g>
+<g id="hero"><g id="hs"><image id="p0" href="../assets/experience/claude/asset-9.webp" x="-78" y="-406" width="157" height="406" opacity="0"/><g id="p9" opacity="0"></g></g></g></g>
+<g id="ttl" fill="#193875" font-style="italic" class="an" transform="rotate(-5 200 480)">
+<text x="77" y="455" font-size="193">A LIFE</text><text x="73" y="625" font-size="186">IN MOTION</text></g>
+<image id="hand" href="../assets/experience/hand-reaching-v12.webp" x="0" y="-40" width="1020" height="340" preserveAspectRatio="xMidYMid meet"/>
+<rect x="-1600" y="-900" width="4800" height="2700" fill="url(#paperFiber)" opacity=".25" pointer-events="none" style="mix-blend-mode:multiply"/>
+</g>
+<pattern id="paperFiber" width="210" height="210" patternUnits="userSpaceOnUse"><image href="../assets/experience/paper-grain.png" width="210" height="210"/></pattern>
+<pattern id="cityPrint" width="1460" height="980" x="-740" y="360" patternUnits="userSpaceOnUse"><rect width="1460" height="980" fill="#203765"/><image href="../assets/about/shahrisabz-background.webp" width="1460" height="980" preserveAspectRatio="xMidYMid slice" style="mix-blend-mode:screen"/></pattern>
+</defs>
+
+<g>
+<g id="c2"><rect x="-1600" y="-900" width="4800" height="2700" fill="#2548d8"/>
+<circle cx="1180" cy="540" r="430" fill="#ff6a55"/>
+<text id="big" class="an" x="700" y="680" font-size="640" text-anchor="middle" fill="none" stroke="#f7ecdc" stroke-width="5">02</text>
+<g id="t1"><text class="an" font-size="170" fill="#f7ecdc">LEARNING</text></g>
+<g id="t2"><text class="an" font-size="170" fill="#f7ecdc">BY DOING</text></g>
+<g id="t3"><rect y="-52" width="540" height="76" rx="38" fill="#0f1a36"/><text class="sg" x="36" y="-2" font-size="40" fill="#f7ecdc">PDP University</text></g>
+<g id="t4"><text id="dir" class="sg" font-size="28" fill="#f7ecdc"></text></g>
+<g id="education-detail"><text x="110" y="795" class="sg" font-size="26" fill="#f7ecdc">TASHKENT · 2026–PRESENT · AI GRANT 78/100</text></g><g id="studyRest"><image href="../assets/experience/seated.webp" x="1040" y="350" width="350" height="465"/></g><g id="learningPose"><image href="../assets/experience/original-phone.webp" width="185" height="470"/></g><g id="pg">
+<g id="ph">
+<rect x="30" y="60" width="1680" height="980" fill="#0a1440" opacity=".38"/>
+<rect x="-40" y="-40" width="1680" height="980" fill="#f7ecdc"/>
+<image href="../assets/experience/slam-dunk-paper-background.webp" width="1600" height="900" preserveAspectRatio="xMidYMid slice"/><rect x="650" y="-80" width="300" height="86" fill="#ffd9d2" opacity=".85" transform="rotate(-3 800 -40)"/>
+</g>
+<g id="card"><rect x="-460" y="-290" width="920" height="580" rx="14" fill="#f7ecdc" filter="url(#ps)"/>
+<text id="ct" class="sg" font-size="28" fill="#ff6a55" letter-spacing="6">PROJECT 01</text>
+<rect id="ul" x="-410" y="-80" width="0" height="26" fill="#ff6a55" opacity=".35"/>
+<g id="pn"><text class="an" font-size="112" fill="#0f1a36">Slam Dunk Store</text></g>
+<g id="pd"><text id="dsc" class="sg" font-size="29" fill="#0f1a36"></text></g>
+<g id="pr"><rect y="-44" width="830" height="64" rx="32" fill="#ff6a55"/><text id="rol" class="sg" x="28" y="-3" font-size="25" fill="#0f1a36"></text></g></g>
+<use id="tx" href="#txi" transform="scale(3.131 2.426)" style="mix-blend-mode:multiply;opacity:0"/><g id="fold"></g>
+</g></g>
+
+<g id="thinking"><image href="../assets/experience/resting.webp" x="1200" y="110" width="180" height="445"/></g><g id="otherWork"><rect x="1110" y="575" width="420" height="235" rx="4" fill="#f7ecdc"/><text x="1140" y="622" class="sg" fill="#d65443" font-size="19" letter-spacing="3">ALSO EXPLORING</text><text x="1140" y="677" class="sg" fill="#0f1a36" font-size="27">Customer retention</text><text x="1140" y="713" class="sg" fill="#0f1a36" font-size="21">Behavioural data → predictions</text><text x="1140" y="767" class="sg" fill="#0f1a36" font-size="25">RAG assistants · FAISS</text></g><g id="c4" clip-path="url(#cw)"><rect x="-1600" y="-900" width="4800" height="2700" fill="#ff6a55"/>
+<g id="ring" fill="none" stroke="#f7ecdc" opacity=".4"><circle r="330" stroke-width="6"/><circle r="230" stroke-width="3"/></g>
+<g id="leanPose"><image href="../assets/experience/leaning.webp" x="1280" y="440" width="175" height="406"/></g><g id="f1"><text class="an" font-size="250" fill="#f7ecdc" text-anchor="middle">THE NEXT</text></g>
+<g id="f2"><text class="an" font-size="250" fill="#f7ecdc" text-anchor="middle">CHAPTER</text></g>
+<g id="f3"><text class="sg" font-size="54" fill="#0f1a36" text-anchor="middle" letter-spacing="8">Oybek Karimjonov</text></g></g>
+
+<g id="ball" filter="url(#ps)"><image href="../assets/experience/crumpled-paper-ball-800.webp" x="-150" y="-148" width="300" height="296"/></g>
+
+<use id="mU" href="#main"/><use id="mL" href="#main" clip-path="url(#cL)"/><use id="mR" href="#main" clip-path="url(#cR)"/>
+<g id="eL"><path id="ez1" fill="none" stroke="#f7ecdc" stroke-width="12"/></g><g id="eR"><path id="ez2" fill="none" stroke="#f7ecdc" stroke-width="12"/></g>
+<g id="countdownShell"><rect id="countdownBackdrop" x="-1600" y="-900" width="4800" height="2700" fill="#0d0c0b"/><g clip-path="url(#vb)"><use id="cdL" href="#cd" clip-path="url(#sl)"/><use id="cdR" href="#cd" clip-path="url(#sr)"/></g></g>
+</g></svg>
+<canvas id="gr" width="320" height="180"></canvas>
+</div>
+<div class="u" id="tc"></div><div class="u" id="rl"><i id="rf"></i></div>
+<div class="u" id="hn" role="status"><svg class="chev" viewBox="0 0 48 44" aria-hidden="true"><path d="M6 24 24 8l18 16"/><path d="M6 38 24 22l18 16"/></svg><span class="lbl-t">Swipe up</span><span class="lbl-d">Scroll down</span></div>
+
+<script src="experience-gait.js?v=v14"></script><script src="experience-story.js?v=v14"></script><script src="return-to-world.js?v=v14"></script></body></html>

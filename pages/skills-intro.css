@@ -1,0 +1,35 @@
+/* Entrance only: preserve the existing gallery composition and typography. */
+/* Retain the camera's final framing after temporary GSAP styles are cleared. */
+.png-background>img{transform:translate3d(var(--bg-x,0px),var(--bg-y,0px),0) scale(1.3);transform-origin:63% 58%}
+.is-loading,.is-loading body{overflow:hidden!important}
+.intro-bypass .scene-loader{display:none!important}
+.intro-active .world-return-fallback{visibility:hidden!important;pointer-events:none!important}
+.intro-active .portal-invite,.intro-active .sprite-caption{opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+.intro-active .portal-field,.intro-active .passage-header,.intro-active main,.intro-active .journey-footer{pointer-events:none}
+.intro-active .passage-header,.intro-active .opening>*,.intro-active .journey-footer,.intro-active .scroll-prompt{opacity:0}
+.scene-loader{position:fixed;inset:0;z-index:50;display:block;isolation:isolate;overflow:hidden;background:transparent;color:#e9e8de}
+.intro-visual{position:absolute;inset:0;overflow:hidden;background:transparent;perspective:1100px}
+.intro-near{position:absolute;inset:-1%;background-size:cover;background-position:63% center;transform-origin:63% 48%;will-change:transform,opacity}
+/* Separate opaque stone faces: no duplicated scenery or ghosted crystal. */
+.intro-near{z-index:2;opacity:1;background-image:url('../assets/skills/scene/crystal-passage-rocks.webp');filter:brightness(.45);pointer-events:none}
+.intro-near-left{clip-path:polygon(0 0,63% 0,62.5% 12%,63.4% 27%,62.7% 42%,63.3% 58%,62.6% 74%,63.5% 89%,63% 100%,0 100%)}
+.intro-near-right{clip-path:polygon(63% 0,100% 0,100% 100%,63% 100%,63.5% 89%,62.6% 74%,63.3% 58%,62.7% 42%,63.4% 27%,62.5% 12%)}
+.intro-darkness{position:absolute;z-index:3;inset:0;background:#030506;pointer-events:none}
+.intro-haze{position:absolute;z-index:4;inset:20% -20% -20%;opacity:0;background:radial-gradient(ellipse at 35% 75%,#a4c4b431,transparent 47%),radial-gradient(ellipse at 70% 70%,#d9e3d120,transparent 40%);pointer-events:none;will-change:transform,opacity}
+.intro-seam{position:absolute;z-index:5;left:63%;top:4%;height:92%;width:40vw;max-width:650px;opacity:0;transform:translateX(-50%);transform-origin:center;background:radial-gradient(ellipse at center,#fff7deeb 0%,#f5dfad99 5%,#d3c29638 20%,#c3b8910d 45%,transparent 70%);pointer-events:none;will-change:transform,opacity}
+.intro-seam::after{content:'';position:absolute;left:49.65%;width:.7%;top:13%;bottom:13%;background:linear-gradient(transparent,#fff9e9 23%,#fffdf3 55%,#f1e6c6 78%,transparent);box-shadow:0 0 14px 2px #fff0c955}
+.intro-light{position:absolute;z-index:4;inset:0;opacity:0;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(ellipse 32% 80% at 63% 47%,#ead9a936,transparent 75%),conic-gradient(from 153deg at 63% 45%,transparent 0deg,#e7dcb018 11deg,transparent 24deg,#e7dcb00c 35deg,transparent 52deg);transform-origin:63% 45%}
+.intro-motes{position:absolute;z-index:6;inset:0;opacity:0;pointer-events:none;background:radial-gradient(circle at 42% 37%,#e5d5ab99 0 1px,transparent 2px),radial-gradient(circle at 57% 64%,#f5dfb2aa 0 .7px,transparent 1.6px),radial-gradient(circle at 72% 29%,#e7e1b880 0 .8px,transparent 1.8px),radial-gradient(circle at 29% 71%,#c3b08466 0 .7px,transparent 1.6px),radial-gradient(circle at 81% 57%,#d7c7a766 0 .6px,transparent 1.5px)}
+.intro-topline{position:absolute;z-index:3;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:30px 4%;gap:20px;background:linear-gradient(#03050666,transparent)}
+.loader-brand{margin:0;font-size:10px!important;font-weight:500;letter-spacing:.28em;color:#e9e8de!important}
+.intro-skip{border:1px solid #dfddc72a;border-radius:2px;padding:11px 13px;background:#080c0e45;color:#deded0;font-size:9px;letter-spacing:.18em;transition:background .2s,border-color .2s}
+.intro-skip:hover{background:#1c2529aa;border-color:#dfddc780}
+.intro-skip span{margin-left:12px;color:#b6b9ad}
+.intro-caption{position:absolute;z-index:7;bottom:7%;left:4%;margin:0;color:#e4e1d3;font-size:10px;letter-spacing:.3em;opacity:0}
+.intro-caption::before{content:'';display:block;width:28px;height:1px;margin-bottom:16px;background:#d5c3938c}
+.intro-replay{background:none;color:#bbc5c0;border:0;padding:9px 3px;font-size:9px;white-space:nowrap;letter-spacing:.02em}
+.intro-replay:hover{color:#eee8db}
+.intro-replay>span{margin-right:5px}
+@media(max-width:1050px){.intro-replay{font-size:8px}.intro-replay>span{display:none}}
+@media(max-width:700px){.intro-topline{padding:22px 6%;gap:12px}.loader-brand{font-size:8px!important;letter-spacing:.2em}.intro-skip{font-size:8px;padding:10px}.intro-skip span{display:none}.intro-caption{left:6%;bottom:8%;font-size:8px;letter-spacing:.23em}.intro-near{background-position:63% center}.intro-replay{font-size:8px;padding:8px 2px}.intro-replay>span{display:none}.journey-footer{column-gap:5px}}
+@media(prefers-reduced-motion:reduce){.intro-near,.intro-haze{will-change:auto}}
